@@ -7,7 +7,7 @@ lang: en
 
 # Asami Privacy Policy
 
-Effective date: November 24, 2026
+Effective date: December 29, 2026
 
 Asami ("we") is a Japanese-learning app developed and run by an individual developer. This policy explains what information we collect, why we collect it, how we use and protect it, and how you can manage your information.
 
@@ -44,12 +44,12 @@ We do not sell your personal information. Apart from Google (Gemini, Google Clou
 
 ## Storage and security
 
-Data is encrypted in transit over HTTPS, stored on servers we manage, and backed up regularly with encryption. We keep your data while your account exists. When you delete your account, its data is removed from our server database immediately, and copies in backups are cleared as backups rotate.
+Data is encrypted in transit over HTTPS, stored on servers we manage, and backed up regularly with encryption. We keep your data while your account exists. When you delete your account, it is deactivated immediately and its data is permanently deleted from our server database after 30 days. Copies in backups are cleared as backups rotate.
 
 ## Your rights
 
 - **View and edit**: change your nickname, avatar, and bio on the "Me" page; manage favorites, memory cards, and similar data on their own pages.
-- **Delete your account**: under "Settings → Account → Delete Account" or "Me → Account → Delete Account", confirm with your password (or re-authenticate with Apple) and your account and all of its personal data (including community content you posted) are permanently deleted and cannot be recovered.
+- **Delete your account**: under "Settings → Account → Delete Account" or "Me → Account → Delete Account", confirm with your password (or re-authenticate with Apple). Your account is deactivated immediately, you are signed out on all devices, and community content you posted is no longer shown to others. After 30 days, your account and all of its personal data (including community content you posted) are automatically and permanently deleted and cannot be recovered. To restore your account within those 30 days, contact us through the support URL on the App Store page. You can also register a new account with the same email address or Apple Account; the old account's data will still be deleted on schedule. If you delete your account from an older version of the app, your data is permanently deleted immediately. If you keep only one of two accounts when linking an email address, the other account is also deactivated and permanently deleted after 30 days.
 - **Block and report**: use the "…" next to any community content to report it or block its author.
 
 ## Minors
